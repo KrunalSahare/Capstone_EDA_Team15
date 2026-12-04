@@ -1,0 +1,6 @@
+2026-12-03 10:31:42,166 INFO Starting pipeline input=data\raw\ecommerce-transactions-raw.csv chunk_size=50000
+2026-12-03 10:32:15,209 INFO Processed chunk=10 raw_rows=500000 retained_rows=500000
+2026-12-03 10:32:50,201 INFO Processed chunk=20 raw_rows=1000000 retained_rows=1000000
+2026-12-03 10:33:25,958 INFO Processed chunk=30 raw_rows=1500000 retained_rows=1500000
+2026-12-03 10:34:01,934 INFO Processed chunk=40 raw_rows=2000000 retained_rows=2000000
+2026-12-03 10:34:05,228 INFO Completed raw_rows=2030000 retained_rows=2000000 exact_duplicates=30000
