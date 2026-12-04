@@ -1,0 +1,191 @@
+{
+  "input": "data\\raw\\ecommerce-transactions-raw.csv",
+  "file_bytes": 515319234,
+  "rows": 2030000,
+  "column_count": 30,
+  "columns": [
+    "transaction_id",
+    "user_id",
+    "product_id",
+    "product_category",
+    "sub_category",
+    "product_price",
+    "discount_percent",
+    "final_price",
+    "quantity",
+    "transaction_date",
+    "payment_mode",
+    "order_status",
+    "delivery_date",
+    "delivery_days",
+    "return_flag",
+    "return_reason",
+    "return_date",
+    "seller_rating",
+    "customer_rating",
+    "buyer_state",
+    "seller_state",
+    "customer_segment",
+    "gst_amount",
+    "shipping_cost",
+    "refund_amount",
+    "device_type",
+    "browser_type",
+    "session_duration_min",
+    "has_reviews",
+    "loyalty_member"
+  ],
+  "missing_blank_counts": {
+    "transaction_id": 0,
+    "user_id": 0,
+    "product_id": 0,
+    "product_category": 0,
+    "sub_category": 0,
+    "product_price": 0,
+    "discount_percent": 0,
+    "final_price": 0,
+    "quantity": 0,
+    "transaction_date": 0,
+    "payment_mode": 338420,
+    "order_status": 0,
+    "delivery_date": 405875,
+    "delivery_days": 405875,
+    "return_flag": 0,
+    "return_reason": 1725017,
+    "return_date": 1725017,
+    "seller_rating": 203413,
+    "customer_rating": 203413,
+    "buyer_state": 0,
+    "seller_state": 0,
+    "customer_segment": 0,
+    "gst_amount": 0,
+    "shipping_cost": 20377,
+    "refund_amount": 1725017,
+    "device_type": 0,
+    "browser_type": 0,
+    "session_duration_min": 0,
+    "has_reviews": 0,
+    "loyalty_member": 678474
+  },
+  "missing_blank_percent": {
+    "transaction_id": 0.0,
+    "user_id": 0.0,
+    "product_id": 0.0,
+    "product_category": 0.0,
+    "sub_category": 0.0,
+    "product_price": 0.0,
+    "discount_percent": 0.0,
+    "final_price": 0.0,
+    "quantity": 0.0,
+    "transaction_date": 0.0,
+    "payment_mode": 16.670935960591134,
+    "order_status": 0.0,
+    "delivery_date": 19.993842364532018,
+    "delivery_days": 19.993842364532018,
+    "return_flag": 0.0,
+    "return_reason": 84.97620689655172,
+    "return_date": 84.97620689655172,
+    "seller_rating": 10.020344827586207,
+    "customer_rating": 10.020344827586207,
+    "buyer_state": 0.0,
+    "seller_state": 0.0,
+    "customer_segment": 0.0,
+    "gst_amount": 0.0,
+    "shipping_cost": 1.0037931034482759,
+    "refund_amount": 84.97620689655172,
+    "device_type": 0.0,
+    "browser_type": 0.0,
+    "session_duration_min": 0.0,
+    "has_reviews": 0.0,
+    "loyalty_member": 33.42236453201971
+  },
+  "numeric_parse_invalid_counts": {
+    "product_price": 0,
+    "discount_percent": 0,
+    "final_price": 0,
+    "quantity": 0,
+    "delivery_days": 0,
+    "seller_rating": 0,
+    "customer_rating": 0,
+    "gst_amount": 0,
+    "shipping_cost": 0,
+    "refund_amount": 0,
+    "session_duration_min": 0
+  },
+  "numeric_ranges": {
+    "product_price": {
+      "min": 500.00304453215625,
+      "max": 75484.83292022003
+    },
+    "discount_percent": {
+      "min": -10.0,
+      "max": 120.0
+    },
+    "final_price": {
+      "min": -13422.8726842041,
+      "max": 66330.36590428396
+    },
+    "quantity": {
+      "min": 1.0,
+      "max": 11.0
+    },
+    "delivery_days": {
+      "min": 3.0,
+      "max": 15.0
+    },
+    "seller_rating": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "customer_rating": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "gst_amount": {
+      "min": -6446.584993815113,
+      "max": 40518.44159882787
+    },
+    "shipping_cost": {
+      "min": -99.9968058220946,
+      "max": 0.0
+    },
+    "refund_amount": {
+      "min": -45940.96396255928,
+      "max": 225783.75939536007
+    },
+    "session_duration_min": {
+      "min": 9.394045557065068e-06,
+      "max": 217.1939278738797
+    }
+  },
+  "date_parse_invalid_counts": {
+    "transaction_date": 0,
+    "delivery_date": 0,
+    "return_date": 0
+  },
+  "duplicate_transaction_id_rows": 30000,
+  "distinct_nonblank_transaction_ids": 2000000,
+  "blank_transaction_ids": 0,
+  "duplicate_id_rows_with_identical_64bit_row_hash": 30000,
+  "duplicate_id_rows_with_different_row_hash": 0,
+  "duplicate_hash_note": "64-bit pandas row hashes are a screening aid, not collision-proof byte-level equality; use the historical profile for exact full-row duplicate verification.",
+  "early_delivery_dates": 32714,
+  "category_counts": {
+    "BEAUTY": 254260,
+    "SPORTS": 253982,
+    "CLOTHING": 253953,
+    "GROCERIES": 253950,
+    "BOOKS": 253709,
+    "ELECTRONICS": 253602,
+    "FURNITURE": 253276,
+    "HOME": 253268
+  },
+  "checks": {
+    "discount_negative": 96664,
+    "discount_over_100": 96804,
+    "negative_final_price": 92048,
+    "negative_shipping": 10165,
+    "negative_refund": 13914
+  },
+  "method": "Pandas chunked scan; SQLite disk-backed transaction-ID uniqueness tracking; source CSV opened read-only."
+}

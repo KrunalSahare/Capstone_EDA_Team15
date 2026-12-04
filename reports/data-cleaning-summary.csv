@@ -1,0 +1,87 @@
+metric,count,percent_of_raw_rows,action
+row_count,2000000,98.5222,Exact duplicate rows removed; all other transactions retained
+duplicate_transaction_id_rows,30000,1.4778,Exact repeated rows removed
+exact_duplicate_rows,30000,1.4778,One copy retained for each exact row
+missing:transaction_id,0,0.0000,Preserved; no imputation
+missing:user_id,0,0.0000,Preserved; no imputation
+missing:product_id,0,0.0000,Preserved; no imputation
+missing:product_category,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:sub_category,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:product_price,0,0.0000,Preserved; no imputation
+missing:discount_percent,0,0.0000,Preserved; no imputation
+missing:final_price,0,0.0000,Preserved; no imputation
+missing:quantity,0,0.0000,Preserved; no imputation
+missing:transaction_date,0,0.0000,Preserved; no imputation
+missing:payment_mode,333422,16.4247,Preserved; categorical reporting fields use UNKNOWN
+missing:order_status,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:delivery_date,399817,19.6954,Preserved; no imputation
+missing:delivery_days,399817,19.6954,Preserved; no imputation
+missing:return_flag,0,0.0000,Preserved; no imputation
+missing:return_reason,1699451,83.7168,Preserved; categorical reporting fields use UNKNOWN
+missing:return_date,1699451,83.7168,Preserved; no imputation
+missing:seller_rating,200254,9.8647,Preserved; no imputation
+missing:customer_rating,200254,9.8647,Preserved; no imputation
+missing:buyer_state,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:seller_state,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:customer_segment,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:gst_amount,0,0.0000,Preserved; no imputation
+missing:shipping_cost,20071,0.9887,Preserved; no imputation
+missing:refund_amount,1699451,83.7168,Preserved; no imputation
+missing:device_type,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:browser_type,0,0.0000,Preserved; categorical reporting fields use UNKNOWN
+missing:session_duration_min,0,0.0000,Preserved; no imputation
+missing:has_reviews,0,0.0000,Preserved; no imputation
+missing:loyalty_member,668259,32.9192,Preserved; categorical reporting fields use UNKNOWN
+customer_rating_invalid_flag,0,0.0000,Flagged; source value preserved
+customer_rating_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+delivery_before_transaction_flag,32210,1.5867,Flagged; transaction retained; invalid delivery duration left null
+delivery_date_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+delivery_days_mismatch_flag,32210,1.5867,Valid delivery duration recalculated in delivery_days_recalculated
+delivery_days_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+delivery_over_30_days_flag,0,0.0000,Flagged; source value preserved
+discount_above_100_flag,95411,4.7000,Flagged; source value preserved
+discount_below_zero_flag,95205,4.6899,Flagged; source value preserved
+discount_percent_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+final_price_invalid_flag,90718,4.4689,Flagged; source value preserved
+final_price_mismatch_eligible_flag,90576,4.4619,Flagged; derived_final_price added only when price and discount are valid
+final_price_mismatch_flag,100073,4.9297,Flagged; derived_final_price added only when price and discount are valid
+final_price_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+gst_amount_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+gst_rate_mismatch_flag,0,0.0000,Flagged; source value preserved
+has_reviews_invalid_flag,0,0.0000,Flagged; source value preserved
+negative_delivery_days_flag,0,0.0000,Flagged; source value preserved
+negative_gst_flag,90718,4.4689,Flagged; source value preserved
+negative_refund_flag,13708,0.6753,Flagged; source value preserved
+negative_shipping_cost_flag,10003,0.4928,Flagged; source value preserved
+product_id_format_invalid_flag,0,0.0000,Flagged; source value preserved
+product_price_invalid_flag,0,0.0000,Flagged; source value preserved
+product_price_over_200k_flag,0,0.0000,Flagged; source value preserved
+product_price_over_500k_flag,0,0.0000,Flagged; source value preserved
+product_price_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+quantity_invalid_flag,0,0.0000,Flagged; source value preserved
+quantity_over_100_flag,0,0.0000,Flagged; source value preserved
+quantity_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+refund_amount_mismatch_over_3pct_flag,0,0.0000,Flagged; source value preserved
+refund_amount_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+return_before_transaction_flag,0,0.0000,Flagged; source value preserved
+return_date_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+return_date_without_flag_flag,0,0.0000,Flagged; source value preserved
+return_flag,2000000,98.5222,Flagged; source value preserved
+return_flag_invalid_flag,0,0.0000,Flagged; source value preserved
+return_reason_without_flag_flag,0,0.0000,Flagged; source value preserved
+returned_missing_date_flag,0,0.0000,Flagged; source value preserved
+returned_missing_reason_flag,0,0.0000,Flagged; source value preserved
+seller_rating_invalid_flag,0,0.0000,Flagged; source value preserved
+seller_rating_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+session_duration_min_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+session_over_600_minutes_flag,0,0.0000,Flagged; source value preserved
+shipping_cost_over_500_flag,0,0.0000,Flagged; source value preserved
+shipping_cost_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+transaction_date_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+transaction_id_format_invalid_flag,0,0.0000,Flagged; source value preserved
+user_id_negative_flag,0,0.0000,Flagged; source value preserved
+user_id_parse_invalid_flag,0,0.0000,Flagged; source value preserved
+zero_gst_flag,0,0.0000,Flagged; source value preserved
+derived_final_price_records,1809384,89.1322,Added derived price only for valid source price and 0-100 discount
+recalculated_valid_delivery_durations,1567973,77.2400,Added date difference only for delivered rows with nonnegative chronology
+revenue_eligible_records,1809384,89.1322,"Derived amount requires valid price, discount, and positive quantity"

@@ -1,0 +1,173 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2452 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(Indian E-Commerce Transaction Analysis - Data Cleaning Report) Tj T*
+(Input: data\\raw\\ecommerce-transactions-raw.csv) Tj T*
+(Raw rows: 2,030,000; retained rows: 2,000,000; removed exact duplicates: 30,000) Tj T*
+(Repeated transaction IDs: 30,000; raw columns: 30) Tj T*
+(Input bytes: 515,319,234) Tj T*
+(Original source columns and values are retained; additions are explicitly named derived/flag fields.) Tj T*
+(Invalid discounts are flagged and preserved; no valid derived price/revenue is produced from them.) Tj T*
+(Early delivery dates are flagged; transactions retained and recalculated duration left missing.) Tj T*
+(Missing ratings, payment and loyalty values are preserved; no rating imputation is performed.) Tj T*
+(Negative shipping/refund/GST values are flagged; they are not replaced with zero.) Tj T*
+() Tj T*
+(Quality metrics \(before -> after\):) Tj T*
+(row_count: 2,030,000 -> 2,000,000) Tj T*
+(duplicate_transaction_id_rows: 30,000 -> 0) Tj T*
+(exact_duplicate_rows: 30,000 -> 0) Tj T*
+(missing:transaction_id: 0 -> 0) Tj T*
+(missing:user_id: 0 -> 0) Tj T*
+(missing:product_id: 0 -> 0) Tj T*
+(missing:product_category: 0 -> 0) Tj T*
+(missing:sub_category: 0 -> 0) Tj T*
+(missing:product_price: 0 -> 0) Tj T*
+(missing:discount_percent: 0 -> 0) Tj T*
+(missing:final_price: 0 -> 0) Tj T*
+(missing:quantity: 0 -> 0) Tj T*
+(missing:transaction_date: 0 -> 0) Tj T*
+(missing:payment_mode: 338,420 -> 333,422) Tj T*
+(missing:order_status: 0 -> 0) Tj T*
+(missing:delivery_date: 405,875 -> 399,817) Tj T*
+(missing:delivery_days: 405,875 -> 399,817) Tj T*
+(missing:return_flag: 0 -> 0) Tj T*
+(missing:return_reason: 1,725,017 -> 1,699,451) Tj T*
+(missing:return_date: 1,725,017 -> 1,699,451) Tj T*
+(missing:seller_rating: 203,413 -> 200,254) Tj T*
+(missing:customer_rating: 203,413 -> 200,254) Tj T*
+(missing:buyer_state: 0 -> 0) Tj T*
+(missing:seller_state: 0 -> 0) Tj T*
+(missing:customer_segment: 0 -> 0) Tj T*
+(missing:gst_amount: 0 -> 0) Tj T*
+(missing:shipping_cost: 20,377 -> 20,071) Tj T*
+(missing:refund_amount: 1,725,017 -> 1,699,451) Tj T*
+(missing:device_type: 0 -> 0) Tj T*
+(missing:browser_type: 0 -> 0) Tj T*
+(missing:session_duration_min: 0 -> 0) Tj T*
+(missing:has_reviews: 0 -> 0) Tj T*
+(missing:loyalty_member: 678,474 -> 668,259) Tj T*
+(customer_rating_invalid_flag: 0 -> 0) Tj T*
+(customer_rating_parse_invalid_flag: 0 -> 0) Tj T*
+(delivery_before_transaction_flag: 32,714 -> 32,210) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2282 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(delivery_date_parse_invalid_flag: 0 -> 0) Tj T*
+(delivery_days_mismatch_flag: 32,714 -> 32,210) Tj T*
+(delivery_days_parse_invalid_flag: 0 -> 0) Tj T*
+(delivery_over_30_days_flag: 0 -> 0) Tj T*
+(discount_above_100_flag: 96,804 -> 95,411) Tj T*
+(discount_below_zero_flag: 96,664 -> 95,205) Tj T*
+(discount_percent_parse_invalid_flag: 0 -> 0) Tj T*
+(final_price_invalid_flag: 92,048 -> 90,718) Tj T*
+(final_price_mismatch_eligible_flag: 91,890 -> 90,576) Tj T*
+(final_price_mismatch_flag: 101,528 -> 100,073) Tj T*
+(final_price_parse_invalid_flag: 0 -> 0) Tj T*
+(gst_amount_parse_invalid_flag: 0 -> 0) Tj T*
+(gst_rate_mismatch_flag: 0 -> 0) Tj T*
+(has_reviews_invalid_flag: 0 -> 0) Tj T*
+(negative_delivery_days_flag: 0 -> 0) Tj T*
+(negative_gst_flag: 92,048 -> 90,718) Tj T*
+(negative_refund_flag: 13,914 -> 13,708) Tj T*
+(negative_shipping_cost_flag: 10,165 -> 10,003) Tj T*
+(product_id_format_invalid_flag: 0 -> 0) Tj T*
+(product_price_invalid_flag: 0 -> 0) Tj T*
+(product_price_over_200k_flag: 0 -> 0) Tj T*
+(product_price_over_500k_flag: 0 -> 0) Tj T*
+(product_price_parse_invalid_flag: 0 -> 0) Tj T*
+(quantity_invalid_flag: 0 -> 0) Tj T*
+(quantity_over_100_flag: 0 -> 0) Tj T*
+(quantity_parse_invalid_flag: 0 -> 0) Tj T*
+(refund_amount_mismatch_over_3pct_flag: 0 -> 0) Tj T*
+(refund_amount_parse_invalid_flag: 0 -> 0) Tj T*
+(return_before_transaction_flag: 0 -> 0) Tj T*
+(return_date_parse_invalid_flag: 0 -> 0) Tj T*
+(return_date_without_flag_flag: 0 -> 0) Tj T*
+(return_flag: 2,030,000 -> 2,000,000) Tj T*
+(return_flag_invalid_flag: 0 -> 0) Tj T*
+(return_reason_without_flag_flag: 0 -> 0) Tj T*
+(returned_missing_date_flag: 0 -> 0) Tj T*
+(returned_missing_reason_flag: 0 -> 0) Tj T*
+(seller_rating_invalid_flag: 0 -> 0) Tj T*
+(seller_rating_parse_invalid_flag: 0 -> 0) Tj T*
+(session_duration_min_parse_invalid_flag: 0 -> 0) Tj T*
+(session_over_600_minutes_flag: 0 -> 0) Tj T*
+(shipping_cost_over_500_flag: 0 -> 0) Tj T*
+(shipping_cost_parse_invalid_flag: 0 -> 0) Tj T*
+(transaction_date_parse_invalid_flag: 0 -> 0) Tj T*
+(transaction_id_format_invalid_flag: 0 -> 0) Tj T*
+(user_id_negative_flag: 0 -> 0) Tj T*
+(user_id_parse_invalid_flag: 0 -> 0) Tj T*
+(zero_gst_flag: 0 -> 0) Tj T*
+(derived_final_price_records: 2,030,000 -> 1,809,384) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 451 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(recalculated_valid_delivery_durations: 2,030,000 -> 1,567,973) Tj T*
+(revenue_eligible_records: 2,030,000 -> 1,809,384) Tj T*
+() Tj T*
+(Outputs:) Tj T*
+(data\\processed\\ecommerce-transactions-cleaned.csv) Tj T*
+(reports\\data-cleaning-summary.csv) Tj T*
+(reports\\data-quality-before-after.csv) Tj T*
+(reports\\data-cleaning-report.pdf) Tj T*
+(logs\\cleaning.log) Tj T*
+(Parquet written: no \(CSV-only option\)) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000000329 00000 n 
+0000002833 00000 n 
+0000002959 00000 n 
+0000005293 00000 n 
+0000005419 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5921
+%%EOF

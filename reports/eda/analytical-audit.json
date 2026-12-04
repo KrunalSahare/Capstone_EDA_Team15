@@ -1,0 +1,457 @@
+{
+  "dataset": {
+    "rows": 2000000,
+    "columns": 124,
+    "original_columns": [
+      "transaction_id",
+      "user_id",
+      "product_id",
+      "product_category",
+      "sub_category",
+      "product_price",
+      "discount_percent",
+      "final_price",
+      "quantity",
+      "transaction_date",
+      "payment_mode",
+      "order_status",
+      "delivery_date",
+      "delivery_days",
+      "return_flag",
+      "return_reason",
+      "return_date",
+      "seller_rating",
+      "customer_rating",
+      "buyer_state",
+      "seller_state",
+      "customer_segment",
+      "gst_amount",
+      "shipping_cost",
+      "refund_amount",
+      "device_type",
+      "browser_type",
+      "session_duration_min",
+      "has_reviews",
+      "loyalty_member"
+    ],
+    "additional_columns_count": 94,
+    "additional_columns": [
+      "user_id_numeric",
+      "user_id_parse_invalid_flag",
+      "product_price_numeric",
+      "product_price_parse_invalid_flag",
+      "discount_percent_numeric",
+      "discount_percent_parse_invalid_flag",
+      "final_price_numeric",
+      "final_price_parse_invalid_flag",
+      "quantity_numeric",
+      "quantity_parse_invalid_flag",
+      "delivery_days_numeric",
+      "delivery_days_parse_invalid_flag",
+      "seller_rating_numeric",
+      "seller_rating_parse_invalid_flag",
+      "customer_rating_numeric",
+      "customer_rating_parse_invalid_flag",
+      "gst_amount_numeric",
+      "gst_amount_parse_invalid_flag",
+      "shipping_cost_numeric",
+      "shipping_cost_parse_invalid_flag",
+      "refund_amount_numeric",
+      "refund_amount_parse_invalid_flag",
+      "session_duration_min_numeric",
+      "session_duration_min_parse_invalid_flag",
+      "transaction_date_parsed",
+      "transaction_date_parse_invalid_flag",
+      "delivery_date_parsed",
+      "delivery_date_parse_invalid_flag",
+      "return_date_parsed",
+      "return_date_parse_invalid_flag",
+      "product_category_normalized",
+      "product_category_reporting",
+      "sub_category_normalized",
+      "sub_category_reporting",
+      "payment_mode_normalized",
+      "payment_mode_reporting",
+      "order_status_normalized",
+      "order_status_reporting",
+      "return_reason_normalized",
+      "return_reason_reporting",
+      "buyer_state_normalized",
+      "buyer_state_reporting",
+      "seller_state_normalized",
+      "seller_state_reporting",
+      "customer_segment_normalized",
+      "customer_segment_reporting",
+      "device_type_normalized",
+      "device_type_reporting",
+      "browser_type_normalized",
+      "browser_type_reporting",
+      "loyalty_member_normalized",
+      "loyalty_member_reporting",
+      "return_flag_normalized",
+      "return_flag_invalid_flag",
+      "has_reviews_normalized",
+      "has_reviews_invalid_flag",
+      "discount_below_zero_flag",
+      "discount_above_100_flag",
+      "product_price_invalid_flag",
+      "final_price_invalid_flag",
+      "quantity_invalid_flag",
+      "final_price_validation_eligible",
+      "derived_final_price",
+      "final_price_mismatch_flag",
+      "final_price_mismatch_eligible_flag",
+      "derived_revenue_amount",
+      "delivery_before_transaction_flag",
+      "delivery_duration_validation_eligible",
+      "delivery_days_recalculated",
+      "delivery_days_mismatch_flag",
+      "negative_delivery_days_flag",
+      "return_reason_without_flag_flag",
+      "return_date_without_flag_flag",
+      "returned_missing_reason_flag",
+      "returned_missing_date_flag",
+      "return_before_transaction_flag",
+      "seller_rating_invalid_flag",
+      "customer_rating_invalid_flag",
+      "negative_shipping_cost_flag",
+      "shipping_cost_over_500_flag",
+      "negative_refund_flag",
+      "negative_gst_flag",
+      "zero_gst_flag",
+      "session_over_600_minutes_flag",
+      "user_id_negative_flag",
+      "product_id_format_invalid_flag",
+      "transaction_id_format_invalid_flag",
+      "product_price_over_200k_flag",
+      "product_price_over_500k_flag",
+      "quantity_over_100_flag",
+      "delivery_over_30_days_flag",
+      "gst_rate_validation_eligible",
+      "gst_rate_mismatch_flag",
+      "refund_amount_mismatch_over_3pct_flag"
+    ],
+    "file_bytes": 1790915454,
+    "schema_matches_profile": true,
+    "raw_sha256": "f4b5941ede20b438209378c38f408f5e574aa733ff4e72258a936aa47e9d85db"
+  },
+  "counts": {
+    "rows": 2000000,
+    "payment_missing": 333422,
+    "cod_all": 334121,
+    "flag_returns": 300549,
+    "flag_date_present": 300549,
+    "flag_date_missing": 0,
+    "flag_tx_date_missing": 0,
+    "flag_valid_lag": 300549,
+    "flag_negative_lag": 0,
+    "flag_lag_0_30": 300549,
+    "flag_lag_over_30": 0,
+    "status_returns": 499746,
+    "status_date_present": 74941,
+    "status_date_missing": 424805,
+    "status_tx_date_missing": 0,
+    "status_valid_lag": 74941,
+    "status_negative_lag": 0,
+    "status_lag_0_30": 74941,
+    "status_lag_over_30": 0,
+    "concordant_returns": 74941,
+    "concordant_date_present": 74941,
+    "concordant_date_missing": 0,
+    "concordant_tx_date_missing": 0,
+    "concordant_valid_lag": 74941,
+    "concordant_negative_lag": 0,
+    "concordant_lag_0_30": 74941,
+    "concordant_lag_over_30": 0,
+    "flag_true_status_not_returned": 225608,
+    "status_returned_flag_false": 424805,
+    "invalid_return_flags": 0,
+    "eligible_formula": 1809384,
+    "eligible_export": 1809384,
+    "formula_diffs_cent": 0,
+    "missing_delivery": 399817,
+    "early_delivery": 32210,
+    "valid_delivery": 1567973,
+    "neg_discount": 95205,
+    "high_discount": 95411,
+    "price_mismatch": 100073,
+    "negative_gst": 90718,
+    "negative_shipping": 10003,
+    "negative_refund": 13708,
+    "refund_mismatch": 0
+  },
+  "revenue": {
+    "eligible_formula_rows": 1809384,
+    "eligible_export_rows": 1809384,
+    "differences_over_0_01_inr": 0,
+    "independent_total_inr": 9435680995.462427,
+    "export_total_inr": 9435680995.462427,
+    "flag_return_gross": 1413075304.5769405,
+    "discordant_value": 3070953823.4813585,
+    "delta_inr": 0.0,
+    "definition": "product_price * (1-discount/100) * quantity when price >= 0, discount in [0,100], quantity > 0; ex-GST and before refunds, all statuses."
+  },
+  "return_metrics": {
+    "flag_rate": 0.1502745,
+    "status_rate": 0.249873,
+    "concordant_rate": 0.0374705,
+    "valid_flag_lag_coverage": 1.0,
+    "flag_within_30": 1.0,
+    "status_date_coverage": 0.14995817875480744
+  },
+  "annual": {
+    "2022": {
+      "transactions": 666100.0,
+      "value": 3147686062.8565264,
+      "cod": 111379.0,
+      "yoy_pct": null
+    },
+    "2023": {
+      "transactions": 666537.0,
+      "value": 3139918896.506432,
+      "cod": 111245.0,
+      "yoy_pct": -0.2467579737937875
+    },
+    "2024": {
+      "transactions": 667363.0,
+      "value": 3148076036.0994587,
+      "cod": 111497.0,
+      "yoy_pct": 0.25978822580743355
+    }
+  },
+  "states": {
+    "AP": {
+      "transactions": 159790.0,
+      "value": 754770192.891947,
+      "share": 0.0799910672324459
+    },
+    "DL": {
+      "transactions": 239833.0,
+      "value": 1131950197.3767657,
+      "share": 0.11996486506073224
+    },
+    "GJ": {
+      "transactions": 160119.0,
+      "value": 754152705.9011166,
+      "share": 0.07992562553394768
+    },
+    "HR": {
+      "transactions": 100183.0,
+      "value": 472498769.66315365,
+      "share": 0.05007574650842647
+    },
+    "KA": {
+      "transactions": 200503.0,
+      "value": 939741096.1426386,
+      "share": 0.09959441153156359
+    },
+    "MH": {
+      "transactions": 299770.0,
+      "value": 1419619691.4708571,
+      "share": 0.15045227706972558
+    },
+    "MP": {
+      "transactions": 60004.0,
+      "value": 282928257.7305074,
+      "share": 0.029984932498943764
+    },
+    "OTHERS": {
+      "transactions": 159672.0,
+      "value": 750518587.4981742,
+      "share": 0.07954047915132939
+    },
+    "PN": {
+      "transactions": 79759.0,
+      "value": 381525025.78518546,
+      "share": 0.04043428619181371
+    },
+    "RJ": {
+      "transactions": 60446.0,
+      "value": 286033097.6840694,
+      "share": 0.030313985585314014
+    },
+    "TN": {
+      "transactions": 199720.0,
+      "value": 946484328.8796203,
+      "share": 0.10030906400235234
+    },
+    "UP": {
+      "transactions": 160478.0,
+      "value": 752753100.9124364,
+      "share": 0.07977729442892692
+    },
+    "WB": {
+      "transactions": 119723.0,
+      "value": 562705943.5259461,
+      "share": 0.05963596520447742
+    }
+  },
+  "top_states": [
+    {
+      "state": "MH",
+      "transactions": 299770.0,
+      "value": 1419619691.4708571,
+      "share": 0.15045227706972558
+    },
+    {
+      "state": "DL",
+      "transactions": 239833.0,
+      "value": 1131950197.3767657,
+      "share": 0.11996486506073224
+    },
+    {
+      "state": "TN",
+      "transactions": 199720.0,
+      "value": 946484328.8796203,
+      "share": 0.10030906400235234
+    },
+    {
+      "state": "KA",
+      "transactions": 200503.0,
+      "value": 939741096.1426386,
+      "share": 0.09959441153156359
+    },
+    {
+      "state": "AP",
+      "transactions": 159790.0,
+      "value": 754770192.891947,
+      "share": 0.0799910672324459
+    }
+  ],
+  "top_two_share": 0.2704171421304578,
+  "non_top_two_value_inr": 6884111106.614804,
+  "categories": {
+    "BEAUTY": {
+      "transactions": 250512.0,
+      "value": 1182018532.7488043,
+      "flag_returns": 37489.0,
+      "share": 0.12527114188337135,
+      "return_rate": 0.14964951778757105
+    },
+    "BOOKS": {
+      "transactions": 250007.0,
+      "value": 1174878309.9470544,
+      "flag_returns": 37443.0,
+      "share": 0.12451441613085983,
+      "return_rate": 0.14976780650141797
+    },
+    "CLOTHING": {
+      "transactions": 250269.0,
+      "value": 1184960480.4005358,
+      "flag_returns": 37657.0,
+      "share": 0.12558293153089614,
+      "return_rate": 0.15046609847803763
+    },
+    "ELECTRONICS": {
+      "transactions": 249847.0,
+      "value": 1179389770.642522,
+      "flag_returns": 37854.0,
+      "share": 0.12499254385663153,
+      "return_rate": 0.1515087233386833
+    },
+    "FURNITURE": {
+      "transactions": 249506.0,
+      "value": 1180932329.4114444,
+      "flag_returns": 37682.0,
+      "share": 0.12515602530218528,
+      "return_rate": 0.151026428222167
+    },
+    "GROCERIES": {
+      "transactions": 250168.0,
+      "value": 1180161739.159763,
+      "flag_returns": 37723.0,
+      "share": 0.1250743576141772,
+      "return_rate": 0.15079066867065333
+    },
+    "HOME": {
+      "transactions": 249464.0,
+      "value": 1175283126.389965,
+      "flag_returns": 37353.0,
+      "share": 0.12455731885755283,
+      "return_rate": 0.14973302761119842
+    },
+    "SPORTS": {
+      "transactions": 250227.0,
+      "value": 1178056706.7623289,
+      "flag_returns": 37348.0,
+      "share": 0.12485126482432488,
+      "return_rate": 0.1492564751205905
+    }
+  },
+  "payment": {
+    "annual_cod": {
+      "2022": 111379,
+      "2023": 111245,
+      "2024": 111497
+    },
+    "annual_cod_mean": 111373.66666666667,
+    "known_mode_cod_share": 0.20048326570973576,
+    "all_mode_cod_share": 0.1670605,
+    "missing_payment_count": 333422,
+    "shifted_transactions_20pct": 22274.733333333337,
+    "savings_inr": {
+      "50": 1113736.666666667,
+      "75": 1670605.0000000002,
+      "100": 2227473.333333334
+    }
+  },
+  "customers": {
+    "unique": 481901,
+    "repeat": 448084,
+    "repeat_rate": 0.929825835596938,
+    "historical_spend_total_inr": 9435680995.462418,
+    "historical_spend_per_spender_inr": 19739.133790628443,
+    "segments": {
+      "BASIC": {
+        "customers": 113810,
+        "repeat_rate": 0.9009665231526228,
+        "repeat_customers": 102539,
+        "historical_eligible_spend_inr": 2285869180.5285635,
+        "spend_per_spender_inr": 20277.201306903724
+      },
+      "STANDARD": {
+        "customers": 113591,
+        "repeat_rate": 0.9012421758766099,
+        "repeat_customers": 102373,
+        "historical_eligible_spend_inr": 2274204586.538594,
+        "spend_per_spender_inr": 20229.17744337046
+      },
+      "PREMIUM": {
+        "customers": 114144,
+        "repeat_rate": 0.9007569386038689,
+        "repeat_customers": 102816,
+        "historical_eligible_spend_inr": 2291031358.644517,
+        "spend_per_spender_inr": 20282.15229239644
+      },
+      "MIXED": {
+        "customers": 140356,
+        "repeat_rate": 1.0,
+        "repeat_customers": 140356,
+        "historical_eligible_spend_inr": 2584575869.750744,
+        "spend_per_spender_inr": 18473.3958726502
+      }
+    },
+    "loyalty_yes_repeat_rate": 0.8794582005130351,
+    "loyalty_no_repeat_rate": 0.8797675456303253,
+    "loyalty_consistent_n": 187297,
+    "loyalty_chi2": 0.042313300166016976,
+    "loyalty_p": 0.8370237201936013
+  },
+  "delivery": {
+    "valid": 1567973,
+    "missing": 399817,
+    "early_excluded": 32210,
+    "mean_days": 8.999729587180392
+  },
+  "financial_data_quality": {
+    "neg_discount": 95205,
+    "high_discount": 95411,
+    "price_mismatch": 100073,
+    "negative_gst": 90718,
+    "negative_shipping": 10003,
+    "negative_refund": 13708,
+    "refund_mismatch": 0,
+    "payment_missing": 333422
+  },
+  "method": "Independent chunked Pandas scan of source fields in cleaned CSV; formula and dates recomputed, not imported from EDA totals."
+}

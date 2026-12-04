@@ -1,0 +1,19 @@
+anomaly,count,share_of_transactions
+Invalid discount (<0 or >100%),190616,0.095308
+Price/discount mismatch,100073,0.0500365
+Early delivery,32210,0.016105
+Negative shipping,10003,0.0050015
+Negative refund,13708,0.006854
+Negative GST,90718,0.045359
+Refund mismatch flag (>3%),0,0.0
+"Product price > INR 50,000",108,5.4e-05
+"Product price > INR 200,000",0,0.0
+"Product price > INR 500,000",0,0.0
+Negative final price,90718,0.045359
+Rating outside 1-5,0,0.0
+Quantity > 10,1,5e-07
+Quantity > 100,0,0.0
+Valid delivery duration > 30 days,0,0.0
+Session > 180 minutes,10,5e-06
+Session > 600 minutes,0,0.0
+Zero GST,0,0.0

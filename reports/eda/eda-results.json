@@ -1,0 +1,868 @@
+{
+  "rows": 2000000,
+  "columns": 124,
+  "input_bytes": 1790915454,
+  "unique_customers": 481901,
+  "return_count": 300549,
+  "return_rate": 0.1502745,
+  "return_lag": {
+    "returned_rows": 300549,
+    "valid_nonnegative_return_lag": 300549,
+    "lag_coverage": 1.0,
+    "0-7": 53885,
+    "8-15": 85858,
+    "16-30": 160806,
+    ">30": 0,
+    "cumulative_within_7_days": 0.179288568586154,
+    "cumulative_within_15_days": 0.46495912480161306,
+    "cumulative_within_30_days": 1.0,
+    "30_days_captures_80_percent": true
+  },
+  "return_status_flag_true_but_status_not_returned": 225608,
+  "status_returned_but_flag_false": 424805,
+  "revenue_eligible_rows": 1809384,
+  "gross_eligible_value_inr_ex_gst_pre_refund": 9435680995.46242,
+  "completed_status_gross_eligible_value_inr": 2358010014.5238295,
+  "valid_delivery_rows": 1567973,
+  "early_delivery_rows": 32210,
+  "missing_delivery_dates": 399817,
+  "missing_payment": 333422,
+  "missing_loyalty": 668259,
+  "missing_seller_rating": 200254,
+  "missing_customer_rating": 200254,
+  "top_two_state_value_share": 0.2704171421304581,
+  "top_states": [
+    {
+      "buyer_state_reporting": "MH",
+      "gross_eligible_value": 1419619691.4708571,
+      "gross_value_share": 0.15045227706972572,
+      "average_transaction_value": 5235.300138554512,
+      "unique_customers": 224390,
+      "return_rate": 0.14963471995196317,
+      "average_delivery_days": 8.98482755680607
+    },
+    {
+      "buyer_state_reporting": "DL",
+      "gross_eligible_value": 1131950197.3767657,
+      "gross_value_share": 0.11996486506073237,
+      "average_transaction_value": 5219.944558137919,
+      "unique_customers": 189809,
+      "return_rate": 0.15084663078058483,
+      "average_delivery_days": 9.002548211198297
+    },
+    {
+      "buyer_state_reporting": "TN",
+      "gross_eligible_value": 946484328.8796202,
+      "gross_value_share": 0.10030906400235244,
+      "average_transaction_value": 5234.66121463639,
+      "unique_customers": 164023,
+      "return_rate": 0.15249349088724215,
+      "average_delivery_days": 9.006574915738945
+    },
+    {
+      "buyer_state_reporting": "KA",
+      "gross_eligible_value": 939741096.1426383,
+      "gross_value_share": 0.09959441153156366,
+      "average_transaction_value": 5185.636773770215,
+      "unique_customers": 164684,
+      "return_rate": 0.15038178979865638,
+      "average_delivery_days": 8.998376644045784
+    },
+    {
+      "buyer_state_reporting": "AP",
+      "gross_eligible_value": 754770192.8919469,
+      "gross_value_share": 0.07999106723244596,
+      "average_transaction_value": 5219.78307370743,
+      "unique_customers": 136363,
+      "return_rate": 0.1501032605294449,
+      "average_delivery_days": 9.018090412161353
+    }
+  ],
+  "categories_by_return": [
+    {
+      "product_category_reporting": "ELECTRONICS",
+      "rows": 249847.0,
+      "returned": 37854.0,
+      "return_rate": 0.1515087233386833,
+      "return_rate_ci_low": 0.150108184903816,
+      "return_rate_ci_high": 0.15291997788625883,
+      "value_coverage": 0.9045455818961204
+    },
+    {
+      "product_category_reporting": "FURNITURE",
+      "rows": 249506.0,
+      "returned": 37682.0,
+      "return_rate": 0.151026428222167,
+      "return_rate_ci_low": 0.14962678594026088,
+      "return_rate_ci_high": 0.1524368161131253,
+      "value_coverage": 0.9050123043133231
+    },
+    {
+      "product_category_reporting": "GROCERIES",
+      "rows": 250168.0,
+      "returned": 37723.0,
+      "return_rate": 0.15079066867065333,
+      "return_rate_ci_low": 0.1493937769472008,
+      "return_rate_ci_high": 0.15219828480863856,
+      "value_coverage": 0.9050637971283297
+    },
+    {
+      "product_category_reporting": "CLOTHING",
+      "rows": 250269.0,
+      "returned": 37657.0,
+      "return_rate": 0.15046609847803763,
+      "return_rate_ci_low": 0.14907073456265685,
+      "return_rate_ci_high": 0.1518721924437212,
+      "value_coverage": 0.9044987593349556
+    },
+    {
+      "product_category_reporting": "BOOKS",
+      "rows": 250007.0,
+      "returned": 37443.0,
+      "return_rate": 0.14976780650141797,
+      "return_rate_ci_low": 0.14837440634115465,
+      "return_rate_ci_high": 0.15117196941533753,
+      "value_coverage": 0.9046146707892179
+    },
+    {
+      "product_category_reporting": "HOME",
+      "rows": 249464.0,
+      "returned": 37353.0,
+      "return_rate": 0.14973302761119842,
+      "return_rate_ci_low": 0.14833825214497784,
+      "return_rate_ci_high": 0.15113859032873614,
+      "value_coverage": 0.9040943783471763
+    },
+    {
+      "product_category_reporting": "BEAUTY",
+      "rows": 250512.0,
+      "returned": 37489.0,
+      "return_rate": 0.14964951778757105,
+      "return_rate_ci_low": 0.14825797394946455,
+      "return_rate_ci_high": 0.1510518063110627,
+      "value_coverage": 0.905142268633838
+    },
+    {
+      "product_category_reporting": "SPORTS",
+      "rows": 250227.0,
+      "returned": 37348.0,
+      "return_rate": 0.1492564751205905,
+      "return_rate_ci_low": 0.1478656622345542,
+      "return_rate_ci_high": 0.15065805699736826,
+      "value_coverage": 0.9045626571073465
+    }
+  ],
+  "categories_by_value": [
+    {
+      "product_category_reporting": "CLOTHING",
+      "gross_eligible_value": 1184960480.4005356,
+      "average_unit_selling_price": 3034.3536255781187,
+      "average_valid_discount_pct": 45.053739927905006,
+      "return_rate": 0.15046609847803763,
+      "average_seller_rating": 4.174929410971455,
+      "average_customer_rating": 4.069528167253377,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 280.1356869773883,
+      "recorded_gst_total_including_negative": 65832443.4847806,
+      "value_coverage": 0.9044987593349556
+    },
+    {
+      "product_category_reporting": "BEAUTY",
+      "gross_eligible_value": 1182018532.7488046,
+      "average_unit_selling_price": 3024.300991811893,
+      "average_valid_discount_pct": 44.878764625202315,
+      "return_rate": 0.14964951778757105,
+      "average_seller_rating": 4.1745863430590076,
+      "average_customer_rating": 4.0667502491443175,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 1007.0386350177682,
+      "recorded_gst_total_including_negative": 236933883.2380376,
+      "value_coverage": 0.905142268633838
+    },
+    {
+      "product_category_reporting": "FURNITURE",
+      "gross_eligible_value": 1180932329.411445,
+      "average_unit_selling_price": 3031.747362269743,
+      "average_valid_discount_pct": 44.959965634216985,
+      "return_rate": 0.151026428222167,
+      "average_seller_rating": 4.175608944485746,
+      "average_customer_rating": 4.069352972562737,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 1009.9930365960773,
+      "recorded_gst_total_including_negative": 236871265.3110931,
+      "value_coverage": 0.9050123043133231
+    },
+    {
+      "product_category_reporting": "GROCERIES",
+      "gross_eligible_value": 1180161739.1597629,
+      "average_unit_selling_price": 3023.757221849709,
+      "average_valid_discount_pct": 45.07539153247534,
+      "return_rate": 0.15079066867065333,
+      "average_seller_rating": 4.174037525670085,
+      "average_customer_rating": 4.0653872425052375,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 279.7087223555724,
+      "recorded_gst_total_including_negative": 65806952.92122756,
+      "value_coverage": 0.9050637971283297
+    },
+    {
+      "product_category_reporting": "ELECTRONICS",
+      "gross_eligible_value": 1179389770.6425223,
+      "average_unit_selling_price": 3028.212917555912,
+      "average_valid_discount_pct": 44.922565686422004,
+      "return_rate": 0.1515087233386833,
+      "average_seller_rating": 4.174034522252618,
+      "average_customer_rating": 4.0666375238239185,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 1009.9663596409165,
+      "recorded_gst_total_including_negative": 236937034.61273396,
+      "value_coverage": 0.9045455818961204
+    },
+    {
+      "product_category_reporting": "SPORTS",
+      "gross_eligible_value": 1178056706.7623286,
+      "average_unit_selling_price": 3029.21678315758,
+      "average_valid_discount_pct": 45.06339851377979,
+      "return_rate": 0.1492564751205905,
+      "average_seller_rating": 4.174359559305787,
+      "average_customer_rating": 4.067798851224646,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 1006.3804840109982,
+      "recorded_gst_total_including_negative": 236485896.46776783,
+      "value_coverage": 0.9045626571073465
+    },
+    {
+      "product_category_reporting": "HOME",
+      "gross_eligible_value": 1175283126.3899646,
+      "average_unit_selling_price": 3021.7332655867162,
+      "average_valid_discount_pct": 45.07428870394921,
+      "return_rate": 0.14973302761119842,
+      "average_seller_rating": 4.175692985924397,
+      "average_customer_rating": 4.067246231281733,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 672.5506289070789,
+      "recorded_gst_total_including_negative": 157477330.31152984,
+      "value_coverage": 0.9040943783471763
+    },
+    {
+      "product_category_reporting": "BOOKS",
+      "gross_eligible_value": 1174878309.9470546,
+      "average_unit_selling_price": 3018.7699667592487,
+      "average_valid_discount_pct": 45.073753095153876,
+      "return_rate": 0.14976780650141797,
+      "average_seller_rating": 4.175631272373985,
+      "average_customer_rating": 4.067647918162047,
+      "average_valid_shipping": 0.0,
+      "average_nonnegative_gst": 278.92244665944907,
+      "recorded_gst_total_including_negative": 65501880.72256194,
+      "value_coverage": 0.9046146707892179
+    }
+  ],
+  "annual": [
+    {
+      "year": "2022",
+      "rows": 666100.0,
+      "gross_eligible_value": 3147686062.8565264,
+      "yoy_growth_pct": NaN
+    },
+    {
+      "year": "2023",
+      "rows": 666537.0,
+      "gross_eligible_value": 3139918896.5064325,
+      "yoy_growth_pct": -0.002467579737937764
+    },
+    {
+      "year": "2024",
+      "rows": 667363.0,
+      "gross_eligible_value": 3148076036.0994587,
+      "yoy_growth_pct": 0.0025978822580743355
+    }
+  ],
+  "payment_distribution": [
+    {
+      "payment_mode_reporting": "WALLET",
+      "rows": 333025.0,
+      "share_all_rows": 0.1665125
+    },
+    {
+      "payment_mode_reporting": "COD",
+      "rows": 334121.0,
+      "share_all_rows": 0.1670605
+    },
+    {
+      "payment_mode_reporting": "UPI",
+      "rows": 333551.0,
+      "share_all_rows": 0.1667755
+    },
+    {
+      "payment_mode_reporting": "NET BANKING",
+      "rows": 332615.0,
+      "share_all_rows": 0.1663075
+    },
+    {
+      "payment_mode_reporting": "CARD",
+      "rows": 333266.0,
+      "share_all_rows": 0.166633
+    },
+    {
+      "payment_mode_reporting": "UNKNOWN",
+      "rows": 333422.0,
+      "share_all_rows": 0.166711
+    }
+  ],
+  "payment_return_rates": [
+    {
+      "payment_mode_reporting": "NET BANKING",
+      "rows": 332615.0,
+      "return_rate": 0.15107857432767613,
+      "return_rate_ci_low": 0.14986554337899183,
+      "return_rate_ci_high": 0.15229966475538753
+    },
+    {
+      "payment_mode_reporting": "COD",
+      "rows": 334121.0,
+      "return_rate": 0.15067295979600204,
+      "return_rate_ci_low": 0.1494640027835894,
+      "return_rate_ci_high": 0.15188994928773608
+    },
+    {
+      "payment_mode_reporting": "WALLET",
+      "rows": 333025.0,
+      "return_rate": 0.15037009233541027,
+      "return_rate_ci_low": 0.14916016300425516,
+      "return_rate_ci_high": 0.15158808756792624
+    },
+    {
+      "payment_mode_reporting": "CARD",
+      "rows": 333266.0,
+      "return_rate": 0.14982026369326604,
+      "return_rate_ci_low": 0.14861260553744374,
+      "return_rate_ci_high": 0.15103599459297049
+    },
+    {
+      "payment_mode_reporting": "UPI",
+      "rows": 333551.0,
+      "return_rate": 0.1493624663094999,
+      "return_rate_ci_low": 0.14815685404312878,
+      "return_rate_ci_high": 0.15057615496679233
+    }
+  ],
+  "cod_scenarios": [
+    {
+      "year": "2022",
+      "observed_transactions": 666100,
+      "observed_cod_transactions": 111379.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 50,
+      "scenario_savings_inr": 1113790.0000000002,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2022",
+      "observed_transactions": 666100,
+      "observed_cod_transactions": 111379.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 75,
+      "scenario_savings_inr": 1670685.0000000002,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2022",
+      "observed_transactions": 666100,
+      "observed_cod_transactions": 111379.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 100,
+      "scenario_savings_inr": 2227580.0000000005,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2023",
+      "observed_transactions": 666537,
+      "observed_cod_transactions": 111245.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 50,
+      "scenario_savings_inr": 1112450.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2023",
+      "observed_transactions": 666537,
+      "observed_cod_transactions": 111245.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 75,
+      "scenario_savings_inr": 1668675.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2023",
+      "observed_transactions": 666537,
+      "observed_cod_transactions": 111245.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 100,
+      "scenario_savings_inr": 2224900.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2024",
+      "observed_transactions": 667363,
+      "observed_cod_transactions": 111497.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 50,
+      "scenario_savings_inr": 1114970.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2024",
+      "observed_transactions": 667363,
+      "observed_cod_transactions": 111497.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 75,
+      "scenario_savings_inr": 1672455.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "2024",
+      "observed_transactions": 667363,
+      "observed_cod_transactions": 111497.0,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 100,
+      "scenario_savings_inr": 2229940.0,
+      "status": "Illustrative estimate; not realized historical savings"
+    },
+    {
+      "year": "AVERAGE_ANNUAL_2022_2024",
+      "observed_transactions": 666666,
+      "observed_cod_transactions": 111373.66666666667,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 50,
+      "scenario_savings_inr": 1113736.666666667,
+      "status": "Annualized estimate from observed annual mean; not realized historical savings"
+    },
+    {
+      "year": "AVERAGE_ANNUAL_2022_2024",
+      "observed_transactions": 666666,
+      "observed_cod_transactions": 111373.66666666667,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 75,
+      "scenario_savings_inr": 1670605.0000000002,
+      "status": "Annualized estimate from observed annual mean; not realized historical savings"
+    },
+    {
+      "year": "AVERAGE_ANNUAL_2022_2024",
+      "observed_transactions": 666666,
+      "observed_cod_transactions": 111373.66666666667,
+      "assumed_share_shifted": 0.2,
+      "assumed_saving_per_shifted_transaction_inr": 100,
+      "scenario_savings_inr": 2227473.333333334,
+      "status": "Annualized estimate from observed annual mean; not realized historical savings"
+    }
+  ],
+  "cod_share_known_payment": 0.20048326570973576,
+  "upi_share_known_payment": 0.20014124751436776,
+  "customer_segments": [
+    {
+      "segment": "BASIC",
+      "unique_customers": 113810,
+      "repeat_customers": 102539,
+      "repeat_rate": 0.9009665231526228,
+      "transactions_per_customer": 4.248783059485107,
+      "historical_total_eligible_spend_inr": 2285869180.5285635,
+      "historical_spend_per_spender_inr": 20277.201306903724,
+      "spend_eligible_customers": 112731,
+      "spend_coverage": 0.9905192865301818
+    },
+    {
+      "segment": "STANDARD",
+      "unique_customers": 113591,
+      "repeat_customers": 102373,
+      "repeat_rate": 0.9012421758766099,
+      "transactions_per_customer": 4.247149862225,
+      "historical_total_eligible_spend_inr": 2274204586.538594,
+      "historical_spend_per_spender_inr": 20229.17744337046,
+      "spend_eligible_customers": 112422,
+      "spend_coverage": 0.9897086917097305
+    },
+    {
+      "segment": "PREMIUM",
+      "unique_customers": 114144,
+      "repeat_customers": 102816,
+      "repeat_rate": 0.9007569386038689,
+      "transactions_per_customer": 4.255151387720773,
+      "historical_total_eligible_spend_inr": 2291031358.644517,
+      "historical_spend_per_spender_inr": 20282.15229239644,
+      "spend_eligible_customers": 112958,
+      "spend_coverage": 0.9896096159237454
+    },
+    {
+      "segment": "MIXED",
+      "unique_customers": 140356,
+      "repeat_customers": 140356,
+      "repeat_rate": 1.0,
+      "transactions_per_customer": 3.9065519108552538,
+      "historical_total_eligible_spend_inr": 2584575869.750744,
+      "historical_spend_per_spender_inr": 18473.3958726502,
+      "spend_eligible_customers": 139908,
+      "spend_coverage": 0.9968081165037476
+    }
+  ],
+  "segment_aov_ci": [
+    {
+      "segment": "BASIC",
+      "n_valid_transaction_values": 602764,
+      "mean_inr": 5220.625022334249,
+      "ci95_low": 5201.835174066381,
+      "ci95_high": 5239.414870602116
+    },
+    {
+      "segment": "STANDARD",
+      "n_valid_transaction_values": 602394,
+      "mean_inr": 5211.279815749627,
+      "ci95_low": 5192.384335003471,
+      "ci95_high": 5230.175296495783
+    },
+    {
+      "segment": "PREMIUM",
+      "n_valid_transaction_values": 604226,
+      "mean_inr": 5212.672875995829,
+      "ci95_low": 5193.8333425852525,
+      "ci95_high": 5231.512409406405
+    }
+  ],
+  "status_counts": [
+    {
+      "order_status_reporting": "RETURNED",
+      "rows": 499746.0,
+      "returned": 74941.0,
+      "return_rate": 0.14995817875480744,
+      "gross_eligible_value": 2363558051.999603
+    },
+    {
+      "order_status_reporting": "CANCELLED",
+      "rows": 499504.0,
+      "returned": 75175.0,
+      "return_rate": 0.15049929530093853,
+      "gross_eligible_value": 2355934387.434286
+    },
+    {
+      "order_status_reporting": "COMPLETED",
+      "rows": 500697.0,
+      "returned": 75225.0,
+      "return_rate": 0.1502405646528739,
+      "gross_eligible_value": 2358010014.523827
+    },
+    {
+      "order_status_reporting": "PENDING",
+      "rows": 500053.0,
+      "returned": 75208.0,
+      "return_rate": 0.15040005759389505,
+      "gross_eligible_value": 2358178541.504701
+    }
+  ],
+  "anomalies": [
+    {
+      "anomaly": "Invalid discount (<0 or >100%)",
+      "count": 190616,
+      "share_of_transactions": 0.095308
+    },
+    {
+      "anomaly": "Price/discount mismatch",
+      "count": 100073,
+      "share_of_transactions": 0.0500365
+    },
+    {
+      "anomaly": "Early delivery",
+      "count": 32210,
+      "share_of_transactions": 0.016105
+    },
+    {
+      "anomaly": "Negative shipping",
+      "count": 10003,
+      "share_of_transactions": 0.0050015
+    },
+    {
+      "anomaly": "Negative refund",
+      "count": 13708,
+      "share_of_transactions": 0.006854
+    },
+    {
+      "anomaly": "Negative GST",
+      "count": 90718,
+      "share_of_transactions": 0.045359
+    },
+    {
+      "anomaly": "Refund mismatch flag (>3%)",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Product price > INR 50,000",
+      "count": 108,
+      "share_of_transactions": 5.4e-05
+    },
+    {
+      "anomaly": "Product price > INR 200,000",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Product price > INR 500,000",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Negative final price",
+      "count": 90718,
+      "share_of_transactions": 0.045359
+    },
+    {
+      "anomaly": "Rating outside 1-5",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Quantity > 10",
+      "count": 1,
+      "share_of_transactions": 5e-07
+    },
+    {
+      "anomaly": "Quantity > 100",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Valid delivery duration > 30 days",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Session > 180 minutes",
+      "count": 10,
+      "share_of_transactions": 5e-06
+    },
+    {
+      "anomaly": "Session > 600 minutes",
+      "count": 0,
+      "share_of_transactions": 0.0
+    },
+    {
+      "anomaly": "Zero GST",
+      "count": 0,
+      "share_of_transactions": 0.0
+    }
+  ],
+  "tests": [
+    {
+      "hypothesis": "H1 Return likelihood differs by product category",
+      "n": 2000000,
+      "method": "Pearson chi-square test of independence",
+      "statistic": 8.551901278756157,
+      "df": 7,
+      "p_value": 0.28644732104227844,
+      "effect_size": 0.0008808798313913404,
+      "effect_name": "bias-corrected Cramer's V",
+      "effect_ci_low": 0.0,
+      "effect_ci_high": 0.003332129862785024,
+      "assumptions": "Expected cells <5: 0/16; Repeated customer transactions may violate row independence.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    },
+    {
+      "hypothesis": "H2 Payment mode associates with return likelihood",
+      "n": 1666578,
+      "method": "Pearson chi-square test of independence",
+      "statistic": 4.832533786210587,
+      "df": 4,
+      "p_value": 0.3049161403260972,
+      "effect_size": 0.000706785474672551,
+      "effect_name": "bias-corrected Cramer's V",
+      "effect_ci_low": 0.0,
+      "effect_ci_high": 0.003084240102507941,
+      "assumptions": "Expected cells <5: 0/10; Missing modes excluded; repeated users may violate row independence.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    },
+    {
+      "hypothesis": "H3 Seller rating associates with return likelihood",
+      "n": 1799746,
+      "clusters": 477716,
+      "method": "Logistic regression; user-clustered sandwich SE",
+      "statistic": -0.1432001534619337,
+      "statistic_name": "robust z",
+      "p_value": 0.8861321086261406,
+      "effect_size": 0.9994598356849399,
+      "effect_name": "odds ratio per 1 rating point",
+      "effect_ci_low": 0.9920957935218365,
+      "effect_ci_high": 1.0068785390181985,
+      "assumptions": "Converged=True; binary outcome; linear log-odds; 477,716 user clusters.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    },
+    {
+      "hypothesis": "H4 Delivery duration associates with customer rating",
+      "n": 1410758,
+      "method": "Spearman rank correlation; Pearson reported as companion",
+      "statistic": 0.0010778148188273662,
+      "p_value": 0.20048275585422953,
+      "effect_size": 0.0010778148188273662,
+      "effect_name": "Spearman rho",
+      "effect_ci_low": -0.0005723607232817363,
+      "effect_ci_high": 0.002727984491000043,
+      "pearson_r": 0.001347764803693781,
+      "pearson_p_value": 0.10941868512744635,
+      "assumptions": "Monotonic association primary; Pearson companion assumes linearity. Valid dates and observed ratings only; Fisher-z approximate CI; repeated customers may be dependent.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    },
+    {
+      "hypothesis": "H5 Segments differ in average transaction value",
+      "n": 1809384,
+      "method": "Kruskal-Wallis test",
+      "statistic": 1.859885391779244,
+      "p_value": 0.3945763205687927,
+      "effect_size": 0.0,
+      "effect_name": "epsilon-squared",
+      "assumptions": "Skewed transaction values; independent groups assumed, but repeat customers can violate row independence. Effect CI is percentile bootstrap using 4,000 resampled observations/group.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver.",
+      "effect_ci_low": 0.0,
+      "effect_ci_high": 0.0005164267608595396
+    },
+    {
+      "hypothesis": "H6 Loyalty membership associates with repeat purchasing",
+      "n": 187297,
+      "method": "Pearson chi-square test of independence",
+      "statistic": 0.042313300166016976,
+      "df": 1,
+      "p_value": 0.8370237201936013,
+      "effect_size": 0.0,
+      "effect_name": "bias-corrected Cramer's V",
+      "effect_ci_low": 0.0,
+      "effect_ci_high": 0.004909539414796149,
+      "assumptions": "Expected cells <5: 0/4; One observation per customer; unknown/mixed loyalty excluded.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    },
+    {
+      "hypothesis": "H7 Interstate and intrastate delivery durations differ",
+      "n": 1567973,
+      "method": "Welch independent-samples t-test",
+      "statistic": -0.9681724471794478,
+      "p_value": 0.3329595931269955,
+      "effect_size": -0.010033822677291582,
+      "effect_name": "mean difference (interstate - intrastate days)",
+      "effect_ci_low": -0.030346389278517197,
+      "effect_ci_high": 0.010278743923934033,
+      "cohens_d": -0.00268149502536908,
+      "assumptions": "Unequal variances allowed; intra n=144,349, inter n=1,423,624; repeated customers may violate row independence.",
+      "p_value_holm": 1,
+      "business_interpretation": "No statistically significant association/difference after Holm correction; estimated effect is descriptive and does not establish a business driver."
+    }
+  ],
+  "definitions": {
+    "return": "return_flag_normalized True / rows; order_status analyzed separately.",
+    "value": "derived_revenue_amount = derived_final_price x quantity; valid 0-100 discount only, ex-GST and pre-refund; gross descriptive transaction value, not recognized revenue.",
+    "completed_value": "Eligible value limited to order_status COMPLETED; not net of return_flag/refunds.",
+    "AOV": "Mean eligible transaction value; invalid discount rows excluded; denominator/coverage supplied.",
+    "delivery": "Recalculated date difference only for valid, non-early delivery records; no SLA/on-time claim.",
+    "historical_LTV": "Observed cumulative eligible spend per user; ex-GST, pre-refund and not predictive.",
+    "missing": "Unknown payment included in distribution denominator; excluded from known-mode return rates; ratings never imputed."
+  },
+  "limitations": [
+    "No COGS: no profit/margin.",
+    "No promised date or SLA: no on-time rate.",
+    "No geographic distances: state comparisons are not distance estimates.",
+    "No population denominators: customer counts are not market penetration.",
+    "COD savings are hypothetical estimates, not realized savings.",
+    "Transaction-level tests may be dependent due to repeat users; H3 uses cluster-robust errors and H6 is at customer level; caveats are reported for other tests.",
+    "Holm correction is applied to H1-H7; large n can make small effects significant."
+  ],
+  "charts": {
+    "return_category": "visualizations\\eda\\return-rate-category.png",
+    "return_reasons": "visualizations\\eda\\return-reasons-category.png",
+    "return_state": "visualizations\\eda\\return-rate-state.png",
+    "return_seller_rating": "visualizations\\eda\\return-rate-seller-rating.png",
+    "return_customer_rating": "visualizations\\eda\\return-rate-customer-rating.png",
+    "return_lag": "visualizations\\eda\\return-lag-bands.png",
+    "return_payment": "visualizations\\eda\\return-rate-payment.png",
+    "return_segment": "visualizations\\eda\\return-rate-segment.png",
+    "delivery_state": "visualizations\\eda\\delivery-state.png",
+    "delivery_seller_state": "visualizations\\eda\\delivery-seller-state.png",
+    "delivery_category": "visualizations\\eda\\delivery-category.png",
+    "delivery_route": "visualizations\\eda\\delivery-route.png",
+    "delivery_monsoon": "visualizations\\eda\\delivery-monsoon.png",
+    "monthly_delivery": "visualizations\\eda\\monthly-delivery.png",
+    "payment_distribution": "visualizations\\eda\\payment-distribution.png",
+    "payment_state": "visualizations\\eda\\payment-by-state.png",
+    "payment_segment": "visualizations\\eda\\payment-by-segment.png",
+    "payment_device": "visualizations\\eda\\payment-by-device.png",
+    "revenue_state": "visualizations\\eda\\gross-value-state.png",
+    "aov_state": "visualizations\\eda\\aov-state.png",
+    "state_customers": "visualizations\\eda\\customers-state.png",
+    "category_revenue": "visualizations\\eda\\gross-value-category.png",
+    "category_price": "visualizations\\eda\\unit-price-category.png",
+    "category_discount": "visualizations\\eda\\discount-category.png",
+    "category_ratings": "visualizations\\eda\\customer-rating-category.png",
+    "category_ship": "visualizations\\eda\\shipping-category.png",
+    "category_gst": "visualizations\\eda\\gst-category.png",
+    "annual_revenue": "visualizations\\eda\\annual-gross-value.png",
+    "monthly_revenue": "visualizations\\eda\\monthly-gross-value.png",
+    "monthly_volume": "visualizations\\eda\\monthly-volume.png",
+    "weekday": "visualizations\\eda\\weekday-volume.png",
+    "ltv_segment": "visualizations\\eda\\historical-spend-segment.png",
+    "repeat_segment": "visualizations\\eda\\repeat-rate-segment.png",
+    "seller_rating_category": "visualizations\\eda\\seller-rating-category.png",
+    "delivery_customer_rating": "visualizations\\eda\\delivery-duration-customer-rating.png",
+    "weekend_weekday": "visualizations\\eda\\weekend-weekday.png",
+    "category_seasonality": "visualizations\\eda\\category-month-volume.png",
+    "price_sample": "visualizations\\eda\\price-sample.png",
+    "quantity_sample": "visualizations\\eda\\quantity-sample.png",
+    "session_sample": "visualizations\\eda\\session-sample.png",
+    "delivery_sample": "visualizations\\eda\\delivery-sample.png",
+    "anomalies": "visualizations\\eda\\anomaly-counts.png",
+    "category_mix_state": "visualizations\\eda\\category-mix-state.png",
+    "return_seasonality": "visualizations\\eda\\monthly-return-rate.png",
+    "monsoon_return": "visualizations\\eda\\monsoon-return-rate.png",
+    "weekday_value": "visualizations\\eda\\weekday-value.png",
+    "monthly_aov": "visualizations\\eda\\monthly-average-transaction-value.png",
+    "segment_repeat": "visualizations\\eda\\repeat-rate-segment.png",
+    "cod_savings": "visualizations\\eda\\cod-savings-scenario.png",
+    "segment_aov": "visualizations\\eda\\aov-segment.png",
+    "segment_returns": "visualizations\\eda\\return-rate-segment.png"
+  },
+  "tables": {
+    "category": "reports\\eda\\category.csv",
+    "category_reason": "reports\\eda\\category-reason.csv",
+    "state": "reports\\eda\\state.csv",
+    "state_payment": "reports\\eda\\state-payment.csv",
+    "state_category": "reports\\eda\\state-category.csv",
+    "seller_state": "reports\\eda\\seller-state.csv",
+    "category_delivery": "reports\\eda\\category-delivery.csv",
+    "payment": "reports\\eda\\payment.csv",
+    "segment": "reports\\eda\\segment.csv",
+    "segment_payment": "reports\\eda\\segment-payment.csv",
+    "segment_device": "reports\\eda\\segment-device.csv",
+    "segment_loyalty": "reports\\eda\\segment-loyalty.csv",
+    "device": "reports\\eda\\device.csv",
+    "status": "reports\\eda\\status.csv",
+    "monthly": "reports\\eda\\monthly.csv",
+    "category_month": "reports\\eda\\category-month.csv",
+    "year": "reports\\eda\\year.csv",
+    "weekday": "reports\\eda\\weekday.csv",
+    "monsoon": "reports\\eda\\monsoon.csv",
+    "route": "reports\\eda\\route.csv",
+    "route_category": "reports\\eda\\route-category.csv",
+    "return_reason": "reports\\eda\\return-reason.csv",
+    "seller_rating_band": "reports\\eda\\seller-rating-band.csv",
+    "customer_rating_band": "reports\\eda\\customer-rating-band.csv",
+    "return_lag_band": "reports\\eda\\return-lag-band.csv",
+    "delivery_day": "reports\\eda\\delivery-day.csv",
+    "weekend": "reports\\eda\\weekend.csv",
+    "year_payment": "reports\\eda\\year-payment.csv"
+  },
+  "interpretations": {
+    "returns": "Observed return-flag rate is 15.0%; return-date lag coverage is 100.0% of flagged returns. 30 days captures 100.0% of valid return lags, so it does reach 80% among observed valid lags.",
+    "revenue": "Gross eligible transaction value is INR 9,435,680,995, ex-GST and pre-refund; 1,809,384 rows have valid derived values.",
+    "regional": "Top two buyer states account for 27.0% of gross eligible value, using the defined ex-GST/pre-refund metric.",
+    "delivery": "There are 32,210 early delivery dates flagged; valid delivery-duration coverage is 78.4% of all transactions."
+  }
+}
